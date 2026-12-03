@@ -1,0 +1,11 @@
+# Reusable defaults for a fresh package setup. The app also merges optional
+# defaults when they are absent. No local preference overrides are included.
+days: [0, 0, 3, 7]
+tone: conversational
+length: short
+language: en
+subject_mode: ai
+instructions: {}
+# Suggested sequence: Day 0 email, Day 0 LinkedIn connection note, Day 3 email,
+# and Day 7 email. Setup asks the rep which steps and spacing to use.
+# Length caps moved to preferences.lengths (see lint/prefs.py).

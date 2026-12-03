@@ -1,0 +1,26 @@
+{
+  "fixture_type": "synthetic Airwallex example",
+  "classification": "synthetic; no live account research or state",
+  "previews": [
+    {
+      "revision": "new",
+      "event_id": "synthetic-preview-new",
+      "copy": {
+        "from": "demo-rep@example.invalid",
+        "to": "synthetic-contact@example.invalid",
+        "subject": "A synthetic engineering workflow question",
+        "body": "Hi there,\n\nThis is a synthetic review example, not real outreach. If an engineering team is considering a new workflow, it may help to begin with the outcome they want to observe and the review standards already in place.\n\nWhat would make a narrowly scoped evaluation useful to your team?\n\nBest,\nDemo reviewer"
+      }
+    },
+    {
+      "revision": "revised",
+      "event_id": "synthetic-preview-revised",
+      "copy": {
+        "from": "demo-rep@example.invalid",
+        "to": "synthetic-contact@example.invalid",
+        "subject": "A synthetic engineering workflow question",
+        "body": "Hi there,\n\nThis is a revised synthetic review example, not real outreach. If an engineering team is considering a new workflow, it may help to begin with the outcome they want to observe, the review standards already in place, and the team's current priorities.\n\nWhat would make a narrowly scoped evaluation useful to your team?\n\nBest,\nDemo reviewer"
+      }
+    }
+  ]
+}

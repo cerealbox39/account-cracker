@@ -1,0 +1,418 @@
+fixture_notice: 'Offline fixture: public-source company facts with synthetic contact
+  labels and no connected systems or operational history.'
+schema_version: 1
+account:
+  name: DBS
+  domain: dbs.com
+  legal_name: DBS Group Holdings Ltd
+  industry: finance
+  subsector: banking
+  research_date: '2026-12-03'
+  fit: mid
+  fit_reason: Public-source offline fixture; not a current account qualification.
+  warm_path:
+    status: none_found
+    note: 'The saved DBS demo recorded warm_path_checked: none_found. The fictional
+      CRM notes are not a path.'
+claims:
+- id: c_stripe
+  section: signals
+  claim: DBS and Stripe signed an MOU to explore jointly developing agentic AI capabilities
+    for DBS customers.
+  quote: Aug 27, 2026 DBS and Stripe signed a memorandum of understanding on cross-border
+    payments and agentic commerce, under which they will explore jointly developing
+    agentic AI capabilities for DBS customers.
+  url: https://www.dbs.com/newsroom/DBS_and_Stripe_partner_to_accelerate_the_digital_and_AI_powered_economy_in_Asia
+  event_date: '2026-08-27'
+  date_checked: '2026-12-02'
+  source_label: snippet
+  status: eligible
+  inference: false
+- id: c_memo
+  section: signals
+  claim: DBS rolled out an agentic credit memo tool to about 1,500 employees, targeting
+    at least a 30% reduction in time spent.
+  quote: Aug 19, 2026 DBS rolled out an agentic AI tool that handles more than 70
+    tasks to draft corporate credit memos to about 1,500 employees, aiming to cut
+    the time spent on them by at least 30%.
+  url: https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements
+  event_date: '2026-08-19'
+  date_checked: '2026-12-02'
+  source_label: snippet
+  status: eligible
+  inference: false
+- id: c_derrick
+  section: org
+  claim: Group COO Synthetic Contact A oversees Operations and Transformation & Data,
+    where Synthetic Contact B is Chief Data and Transformation Officer; DBS has not
+    published Synthetic Contact B's reporting line.
+  quote: Group COO Synthetic Contact A, a role created in Apr 2025, oversees Operations,
+    Transformation & Data, and Marketing & Communications, and Synthetic Contact B
+    holds the title Chief Data and Transformation Officer.
+  url: https://imagine.ai/research/dbs
+  event_date: null
+  date_unknown: true
+  date_checked: '2026-12-02'
+  status: eligible
+  inference: false
+  source_label: snippet
+  source_note: Recorded in the saved DBS demo profile. This dry run did not re-fetch
+    the page, so it is a snippet, not fetched.
+- id: c_eugene
+  section: org
+  claim: DBS's CIO Synthetic Contact D runs central technology and data platforms
+    and reports to the CEO.
+  quote: CEO Tan Su Shan sets the AI strategy, CIO Synthetic Contact D runs the technology
+    and data platforms.
+  url: https://imagine.ai/research/dbs
+  event_date: null
+  date_unknown: true
+  date_checked: '2026-12-02'
+  status: eligible
+  inference: false
+  source_label: snippet
+  source_note: Recorded in the saved DBS demo profile. This dry run did not re-fetch
+    the page, so it is a snippet, not fetched.
+- id: c_eugene_start
+  section: org
+  claim: DBS appointed Synthetic Contact D CIO in May 2024 and said the CIO reports
+    to the CEO.
+  quote: DBS appointed Synthetic Contact D CIO in May 2024 and said the CIO reports
+    to the CEO.
+  url: https://imagine.ai/research/dbs
+  event_date: '2024-05-01'
+  date_precision: month
+  date_checked: '2026-12-02'
+  status: eligible
+  inference: false
+  source_label: snippet
+  source_note: The demo also recorded https://www.dbs.com/newsroom/DBS_appoints_veteran_technologist_Synthetic
+    Contact D_Huang_as_Chief_Information_Officer. This dry run did not re-read that
+    page, so the sentence stays on the profile quote.
+- id: c_ebanx
+  section: customer_proof
+  claim: 'Time to complete a key engineering workstream that was estimated at six
+    weeks: 12 hours'
+  quote: 12 hours Time to complete a key engineering workstream that was estimated
+    at six weeks. The project, scoped for six weeks, was delivered by Devin in about
+    twelve hours.
+  result: 'Time to complete a key engineering workstream that was estimated at six
+    weeks: 12 hours'
+  prose: EBANX had Devin deliver a payment provider integration scoped at six weeks
+    in about 12 hours.
+  scope: One payment provider integration at EBANX. Not typical, and not a DBS result.
+  url: https://devin.ai/customers/ebanx
+  event_date: null
+  date_unknown: true
+  date_checked: '2026-12-03'
+  source_label: fetched
+  status: eligible
+  inference: false
+- id: c_ebanx_prs
+  section: customer_proof
+  claim: 92% Share of merged PRs authored by Devin
+  quote: In the core payments platform, where most of EBANX's engineering work lands,
+    92% of merged PRs are created with Devin.
+  result: 92% Share of merged PRs authored by Devin
+  prose: EBANX reports that 92% of merged PRs in its core payments platform are created
+    with Devin.
+  scope: Core payments platform PRs at EBANX only.
+  url: https://devin.ai/customers/ebanx
+  event_date: null
+  date_unknown: true
+  date_checked: '2026-12-03'
+  source_label: fetched
+  status: eligible
+  inference: false
+- id: c_itau
+  section: customer_proof
+  claim: 6x faster .NET -> Java migration of 59 services
+  quote: 6x faster .NET -> Java migration of 59 services
+  result: 6x faster .NET -> Java migration of 59 services
+  url: https://devin.ai/customers/itau
+  event_date: null
+  date_unknown: true
+  date_checked: '2026-12-03'
+  source_label: fetched
+  status: eligible
+  inference: false
+- id: c_segment
+  section: financial
+  claim: Singapore and Hong Kong delivered total income of SGD 14.7 billion in the
+    DBS Annual Report 2025 geographic segment.
+  quote: Singapore and Hong Kong, our two largest markets, delivered total income
+    growth of 1% to SGD 14.7 billion and 4% to SGD 3.52 billion respectively despite
+    significant rate headwinds.
+  url: https://www.dbs.com/iwov-resources/images/investors/annual-report/dbs-annual-report-2025.pdf
+  event_date: null
+  date_unknown: true
+  date_checked: '2026-12-02'
+  source_label: snippet
+  status: pending_review
+  inference: false
+  source_note: This sentence is a geographic segment. It is not DBS group revenue.
+    The rep flags it in the dry run.
+  exclusion: excluded_from_outreach_while_under_review
+  rep_comment: Stop using that figure. It is a Singapore and Hong Kong segment, not
+    group revenue.
+people:
+- id: p_contact_a
+  name: Synthetic Contact A
+  given_name: Synthetic Contact A
+  title: Group Chief Operating Officer
+  centre: problem_owner
+  bucket: other
+  role_status: confirmed
+  remit_fact_id: c_derrick
+  budget: not_verified
+  why: Published remit covers Operations and Transformation & Data. Budget is not
+    stated.
+  direct_reports_gap: Not modeled in this offline fixture.
+- id: p_contact_d
+  name: Synthetic Contact D
+  given_name: Synthetic Contact D
+  title: Chief Information Officer
+  centre: technical_evaluator
+  bucket: budget_owner
+  role_status: confirmed
+  remit_fact_id: c_eugene
+  budget: not_verified
+  why: Budget owner by title (CIO). Published remit is the technology and data platforms,
+    reporting to the CEO. Budget itself is not verified. The May 2024 start is past
+    the 180-day decay, so it is not a timing trigger.
+- id: p_contact_b
+  name: Synthetic Contact B
+  given_name: Synthetic Contact B
+  title: Chief Data and Transformation Officer
+  centre: transformation
+  bucket: champion
+  direct_reports_gap: 'DBS has not published who reports to him. Verify next: a DBS
+    page or job post that says ''reports to the Chief Data and Transformation Officer''.'
+  role_status: inferred
+  inference_reason: DBS has not published the reporting line. The title sits under
+    the COO's published Transformation & Data remit.
+  reports_to: p_contact_a
+  budget: not_verified
+  why: Relevant title. Reporting line is inferred, so he is not the first outreach
+    recipient.
+- id: p_contact_c
+  name: Soh Synthetic Contact C Tiong
+  given_name: Synthetic Contact C Tiong
+  title: Chief Risk Officer
+  centre: risk_evaluator
+  bucket: other
+  role_status: inferred
+  inference_reason: The saved profile card names him as CRO and marks the card inferred
+    false, but the card has no source URL.
+  budget: not_verified
+  why: Possible risk reviewer. Do not state the remit as fact, and do not draft from
+    this card, until a DBS page is opened.
+- id: p_contact_d_report_1
+  name: null
+  name_status: not_found
+  title: Head of Platform Engineering (predicted role)
+  bucket: direct_report
+  reports_to: p_contact_d
+  report_status: predicted
+  report_reason: A CIO who runs central technology and data platforms usually has
+    a platform engineering head reporting in. DBS has not published the name or the
+    line.
+- id: p_contact_d_report_2
+  name: null
+  name_status: not_found
+  title: Head of Application Development (predicted role)
+  bucket: direct_report
+  reports_to: p_contact_d
+  report_status: predicted
+  report_reason: Typical CIO direct report in a bank. Not published by DBS. Confirm
+    from a DBS job post or talk that names the reporting line.
+signals:
+- id: sig_careers
+  claim: Gain exposure to modern engineering practices that enhance delivery quality,
+    speed, resiliency, and developer productivity.
+  quote: Gain exposure to modern engineering practices that enhance delivery quality,
+    speed, resiliency, and developer productivity.
+  url: https://www.dbs.com/iwov-resources/images/careers/2027-map-list-technology.xlsx
+  event_date: '2026-11-19'
+  effective_start: null
+  date_checked: '2026-12-02'
+  kind: job_posting
+  title: null
+  person_name: null
+  likely_owner_id: null
+  workflow: null
+  independent_urls: []
+  status: rejected
+  reject_reason: Job posting has no named role, or the description has none of the
+    Devin-relevant phrases. The hiring clause is blank.
+  can_lead: false
+  rank_boost: false
+  copy_clause: null
+  buying_intent: null
+  age_days: 14
+- id: sig_index
+  claim: DBS and Kinexys by J.P. Morgan launch industry-first 24/7 interoperability
+    solution for cross border tokenised deposit transfers
+  quote: DBS and Kinexys by J.P. Morgan launch industry-first 24/7 interoperability
+    solution for cross border tokenised deposit transfers
+  url: https://dbs.com/newsroom
+  event_date: '2026-11-16'
+  effective_start: null
+  date_checked: '2026-12-02'
+  kind: initiative
+  title: null
+  person_name: null
+  likely_owner_id: null
+  workflow: tokenised deposit transfers
+  independent_urls: []
+  status: rejected
+  reject_reason: Source URL is a section index, not the document that states the claim.
+  can_lead: false
+  rank_boost: false
+  copy_clause: null
+  buying_intent: null
+- id: sig_memo
+  claim: DBS rolled out an agentic credit memo tool to about 1,500 employees, targeting
+    at least a 30% reduction in time spent.
+  quote: Aug 19, 2026 DBS rolled out an agentic AI tool that handles more than 70
+    tasks to draft corporate credit memos to about 1,500 employees, aiming to cut
+    the time spent on them by at least 30%.
+  url: https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements
+  event_date: '2026-08-19'
+  effective_start: null
+  date_checked: '2026-12-02'
+  kind: initiative
+  title: null
+  person_name: null
+  likely_owner_id: p_contact_a
+  workflow: drafting corporate credit memos
+  independent_urls: []
+  age_days: 106
+  expires_on: '2027-08-19'
+  recheck_date: '2027-01-01'
+  status: accepted
+  reject_reason: null
+  signal_type: initiative
+  can_lead: true
+  rank_boost: false
+  copy_clause: null
+  buying_intent: null
+  tier: mid
+  independent_sources: 1
+- id: sig_stripe
+  claim: DBS and Stripe signed an MOU to explore jointly developing agentic AI capabilities
+    for DBS customers.
+  quote: Aug 27, 2026 DBS and Stripe signed a memorandum of understanding on cross-border
+    payments and agentic commerce, under which they will explore jointly developing
+    agentic AI capabilities for DBS customers.
+  url: https://www.dbs.com/newsroom/DBS_and_Stripe_partner_to_accelerate_the_digital_and_AI_powered_economy_in_Asia
+  event_date: '2026-08-27'
+  effective_start: null
+  date_checked: '2026-12-02'
+  kind: initiative
+  title: null
+  person_name: null
+  likely_owner_id: p_contact_d
+  workflow: agentic payment capabilities
+  independent_urls: []
+  age_days: 98
+  expires_on: '2027-08-27'
+  recheck_date: '2027-01-01'
+  status: accepted
+  reject_reason: null
+  signal_type: initiative
+  can_lead: true
+  rank_boost: false
+  copy_clause: null
+  buying_intent: null
+  tier: mid
+  independent_sources: 1
+- id: sig_contact_d_start
+  claim: DBS appointed Synthetic Contact D CIO in May 2024 and said the CIO reports
+    to the CEO.
+  quote: DBS appointed Synthetic Contact D CIO in May 2024 and said the CIO reports
+    to the CEO.
+  url: https://imagine.ai/research/dbs
+  event_date: '2024-05-01'
+  effective_start: '2024-05-01'
+  date_checked: '2026-12-02'
+  kind: timing_trigger
+  title: Chief Information Officer
+  person_name: Synthetic Contact D
+  likely_owner_id: p_contact_d
+  workflow: null
+  independent_urls: []
+  status: rejected
+  reject_reason: Stale timing trigger. 946 days from the effective start, past the
+    180-day window. Do not infer budget or buying intent.
+  can_lead: false
+  rank_boost: false
+  copy_clause: null
+  buying_intent: null
+  age_days: 946
+  age_basis: effective_start
+  signal_type: timing_trigger
+  weight: 0.0
+hypotheses:
+- id: h_derrick
+  executive_id: p_contact_a
+  ownership: confirmed
+  remit_fact_id: c_derrick
+  priority: Operations and Transformation & Data, including published agentic work
+    for corporate bankers.
+  team_evidence_ids: []
+  verify_next: Open a Group Technology job posting, engineering talk, or technical
+    post that names who builds the credit memo tool or the Stripe agentic work. The
+    banker rollout is not that engineering layer.
+  statement: Synthetic Contact A's remit is confirmed. DBS has published the credit
+    memo rollout and the Stripe MOU. No job posting, engineering talk, or technical
+    blog in this packet shows the team doing the build.
+fictional_crm:
+  label: Mock fixture
+  used_as_warm_path: false
+drafts:
+- id: d_v3
+  recipient_id: p_contact_a
+  channel: email
+  kind: first_email
+  subject: Engineering capacity at DBS
+  text: 'Hi Synthetic Contact A,
+
+
+    I see that DBS and Stripe are exploring agentic AI capabilities for customers.
+
+
+    If that work is taking time from roadmap work, Devin could help free up engineering
+    capacity.
+
+
+
+    Where would extra engineering capacity help operations and transformation most?
+
+
+    Best,
+
+
+    A useful discussion could focus on which engineering outcome matters most and
+    what evidence would show progress, while keeping the team’s existing review standards
+    in view.
+
+    '
+  fact_ids:
+  - c_stripe
+  - c_derrick
+  signal_id: sig_stripe
+  personalised_line: I see that DBS and Stripe are exploring agentic AI capabilities
+    for customers.
+  include_case_study: false
+selected_contacts:
+- id: p_contact_a
+  selected_by: rep
+proof_search:
+- source: devin_customers
+  date: '2026-12-03'
+  status: empty
+- source: web_search
+  date: '2026-12-03'
+  status: empty
+  query: Devin DBS

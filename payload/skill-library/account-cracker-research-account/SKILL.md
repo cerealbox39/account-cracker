@@ -12,6 +12,16 @@ description: >-
 
 Research one company. Do not write outreach in this skill.
 
+## Fast report delivery
+
+For report-only requests, use the approved device-specific HTML template from Bot-private report artifacts directly (mobile when mobile is requested), preserve its structure, styles, and controls, and replace only account-specific content and evidence. Never recreate it from a textual description or inherit the template's account facts. The approved template is a Bot-private prerequisite; if it is absent on a clean rebuild, request the approved template rather than creating a replacement. Do not inspect or launch the app, explore unrelated repositories, or change code unless separately requested.
+
+Time-box retrieval, synthesis, source/content checks, rendering, and delivery as one pass against the report defaults' roughly 60-second engineering target (unmeasured, not a guarantee). Before the target, deliver all four sections with verified findings and explicit `Unavailable` or partial gaps; do not silently continue or promise background completion.
+
+If fresh external evidence is needed, first discover Tavily with `tools.mcp_list_tools({server:"tavily"})`, inspect the `tavily_search` and `tavily_extract` schemas, and use `tools.mcp_call_tool` for one bounded pass. If the user or lead supplied evidence and said not to retrieve more, use it as provided. Never declare Tavily unavailable before checking this route, and do not substitute a generic web provider, another retrieval provider, or an external model writer.
+
+Before delivery, verify every material claim's source, date, evidence label, and link, and keep facts, inferences, and gaps distinct. Deliver the report artifact as soon as these content and provenance checks pass. Then update the private account record, source ledger, run log, and other nonessential bookkeeping; delivery itself never authorizes outreach or sending.
+
 ## Before the first account
 
 If `preferences.depth` is empty, ask whether the rep wants a TL;DR or a full report, save the answer with Apply Rep Feedback, and reuse it. A TL;DR is the short version of the same record, not a different set of facts.

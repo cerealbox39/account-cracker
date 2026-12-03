@@ -56,7 +56,7 @@ ed33f93e0c5ae38cab04e3f3645622e994e3d2e9ca715458992380b6857854e0  ./account-crac
 ca484234ecbeb370637c0c8c1082c853afcb773b2696c624052c72d50a23ef96  ./account-cracker/skills/draft-outreach/SKILL.md
 2143fd87c45981f30945004099710cd7fe71f1e8280698a32c5969ebafe3793f  ./account-cracker/skills/find-devin-signals/SKILL.md
 28af75e1301df058360aa1b250fb0ecfd470a8417e5114affecf2c9f21c5a5b4  ./account-cracker/skills/map-buying-centre/SKILL.md
-ec76aafb35582989d48d72ac0b2561aa9cea674077d3622fef0f8ccdec038382  ./account-cracker/skills/research-account/SKILL.md
+d5a1d0ef74b7040b48982ae5b1e27e515c3576792d461833d1d6ce998ba3e0b4  ./account-cracker/skills/research-account/SKILL.md
 a7cceac83e1f8e4f0dd9b56795feaffada589754338b6a08efb22505ddd39277  ./account-cracker/skills/track-accounts/SKILL.md
 8837b83a63d7463ee40dd9fda323f26007b39bb13bcb616859984ac6b78273ed  ./account-cracker/skills/update-devin-knowledge/SKILL.md
 e7a27b848816677f209097e3db85a4cb6066a172781e0309deb42ffa3d286a61  ./account-cracker/state/README.md
@@ -73,6 +73,6 @@ da06c0e96fd1f0d4e176352d4a671639251a9a71f219d07874a13d80a0f8db49  ./account-crac
 ca484234ecbeb370637c0c8c1082c853afcb773b2696c624052c72d50a23ef96  ./skill-library/account-cracker-draft-outreach/SKILL.md
 2143fd87c45981f30945004099710cd7fe71f1e8280698a32c5969ebafe3793f  ./skill-library/account-cracker-find-devin-signals/SKILL.md
 28af75e1301df058360aa1b250fb0ecfd470a8417e5114affecf2c9f21c5a5b4  ./skill-library/account-cracker-map-buying-centre/SKILL.md
-ec76aafb35582989d48d72ac0b2561aa9cea674077d3622fef0f8ccdec038382  ./skill-library/account-cracker-research-account/SKILL.md
+d5a1d0ef74b7040b48982ae5b1e27e515c3576792d461833d1d6ce998ba3e0b4  ./skill-library/account-cracker-research-account/SKILL.md
 a7cceac83e1f8e4f0dd9b56795feaffada589754338b6a08efb22505ddd39277  ./skill-library/account-cracker-track-accounts/SKILL.md
 8837b83a63d7463ee40dd9fda323f26007b39bb13bcb616859984ac6b78273ed  ./skill-library/account-cracker-update-devin-knowledge/SKILL.md

@@ -14,7 +14,7 @@ Research one company. Do not write outreach in this skill.
 
 ## Fast report delivery
 
-For report-only requests, follow the approved report contract and reuse its saved HTML examples as layout references only, never as account evidence. Do not inspect or launch the app, explore unrelated repositories, or change code unless separately requested.
+For report-only requests, use the approved device-specific HTML template from Bot-private report artifacts directly (mobile when mobile is requested), preserve its structure, styles, and controls, and replace only account-specific content and evidence. Never recreate it from a textual description or inherit the template's account facts. The approved template is a Bot-private prerequisite; if it is absent on a clean rebuild, request the approved template rather than creating a replacement. Do not inspect or launch the app, explore unrelated repositories, or change code unless separately requested.
 
 Time-box retrieval, synthesis, source/content checks, rendering, and delivery as one pass against the report defaults' roughly 60-second engineering target (unmeasured, not a guarantee). Before the target, deliver all four sections with verified findings and explicit `Unavailable` or partial gaps; do not silently continue or promise background completion.
 

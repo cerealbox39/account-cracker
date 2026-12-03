@@ -2,6 +2,8 @@
 
 This pack recreates the Grok Bot **Account Cracker** exactly as it stands on 3 Dec 2026, 10:50 AM SGT, after Brie's decisions that morning. It works for any bot platform that can create an assistant, save skills and run Python, including a Devin bot.
 
+The pack is kept in the GitHub repo [cerealbox39/account-cracker](https://github.com/cerealbox39/account-cracker) on `main`. Get it from there, either by cloning the repo or by downloading it as a zip. The same files are also in the archive `account-cracker-rebuild.tar.gz`.
+
 ## What the bot is
 
 Account Cracker has one job: crack one Cognition target account at a time for Brie, the rep. For each account it finds why now, who to reach and what to say about Devin, prepares the outreach sequence, and can send the emails through Brie's connected Gmail under a send gate.
@@ -20,7 +22,7 @@ payload/
 
 ## Steps
 
-1. **Unpack and verify.** Extract the archive, `cd` into `payload/`, then run `sha256sum -c ../CHECKSUMS.sha256`. Every line must say OK. Stop if any line fails.
+1. **Get the pack and verify.** Clone the repo with `git clone https://github.com/cerealbox39/account-cracker.git`, or download the repo zip from GitHub and unzip it. If you were given `account-cracker-rebuild.tar.gz` instead, extract that. Then go to the folder that holds `REBUILD.md`, `CHECKSUMS.sha256` and `payload/`, `cd` into `payload/`, and run `sha256sum -c ../CHECKSUMS.sha256`. Every line must say OK. Stop if any line fails.
 
 2. **Put the working folder in place.** Copy `payload/account-cracker/` to `/workspace/account-cracker/`, and `payload/manuals/account-cracker.md` to `/workspace/manuals/account-cracker.md`. The persona and skills use these absolute paths. If your platform uses a different root, replace `/workspace/` everywhere in PERSONA.txt, the manual and the skills, and say so in your report.
 
